@@ -1,0 +1,27 @@
+from random import randint
+
+
+def course():
+    tortue = 0
+    lievre = False
+
+    while tortue != 6 and lievre == False:
+        D = randint(1, 6)
+        if D == 6:
+            lievre = True
+        else:
+            tortue = tortue + 1
+
+    return lievre
+
+
+compteur = 0
+for i in range(1000):
+    if course() == True:
+        compteur = compteur + 1
+
+frequence_lievre = compteur / 1000
+frequence_tortue = 1 - frequence_lievre
+
+print("Fréquence du lièvre :", frequence_lievre)
+print("Fréquence de la tortue :", frequence_tortue)

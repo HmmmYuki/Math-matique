@@ -1,0 +1,21 @@
+from random import randint
+
+
+def course():
+    tortue = 0
+    lievre = False
+
+    while tortue != 6 and lievre == False:
+        D = randint(1, 6)
+        if D == 6:
+            lievre = True
+        else:
+            tortue = tortue + 1
+
+    if lievre == True:
+        print("Le lièvre a gagné")
+    else:
+        print("La tortue a gagné")
+
+
+course()
